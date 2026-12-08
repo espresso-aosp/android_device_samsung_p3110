@@ -23,6 +23,7 @@
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),p3110)
+include device/samsung/p3100/kernel.mk
 
 COMMON_P31XX_DIRS := audio liblights power
 include $(foreach common_dirs,$(COMMON_P31XX_DIRS),device/samsung/p3100/$(common_dirs)/Android.mk)
